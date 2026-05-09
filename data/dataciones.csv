@@ -1,0 +1,111 @@
+Sepultura;Tipo;Grupo;Labcode;Mat.;Parte_anat.;Sexo;Edad;_13C;CN;C14;SD;1_calAC;2_calAC;Fuente
+EB 11;SMC;3;Beta-301932;HH;FŽmur ;M;41 Ð 60;-18.4;;3470;40;1878-1702;1894-1687;Aranda y Lozano, 2014
+EB 11;SMC;3;Beta-301933;HH;Frag. Cr‡neo;;41 Ð 60;-18.7;;3670;40;2134-1979;2195-1939;Aranda y Lozano, 2014
+EB 11;SMC;3;Beta-301934;HH;FŽmur der.;M;31 Ð 30;-18.3;;3530;30;1917-1777;1943-1763;Aranda y Lozano, 2014
+EB 11;SMC;3;CNA-2404;HH;Radio der.;F;21 Ð 40;-20.1;;3865;35;2455-2289;2465-2209;Aranda y Lozano, 2014
+EB 11;SMC;3;CNA-2405;HH;Humero der.;F;24 Ð 40;-20.19;;3925;35;2473-2348;2558-2295;Aranda y Lozano, 2014
+EB 11;SMC;3;CNA-2406;HH;Hœmero izq.;M;21 Ð 40;-18.82;;3730;35;2198-2044;2276-2028;Aranda y Lozano, 2014
+EB 11;SMC;3;CNA-2407;HH;Radio izq.;M;21 Ð 40;-19.72;;3860;35;2454-2236;2463-2208;Aranda y Lozano, 2014
+EB 11;SMC;3;CNA-2408;HH;Frag. Cr‡neo;;7 Ð 12;-20.22;;3860;35;2454-2236;2463-2208;Aranda y Lozano, 2014
+EB 11;SMC;3;CNA-2409;HH;Frag. Cr‡neo;M;30 Ð 35;-23.11;;3625;40;3034-1928;2132-1889;Aranda y Lozano, 2014
+EB 11;SMC;3;CNA-2410;HH;Tibia ;M;21 Ð 40;-25.3;;3785;35;2284-2144;2339-2051;Aranda y Lozano, 2014
+EB 11;SMC;3;CNA-2411;HH;Frag. Cr‡neo;M;< 30;-19.02;;3830;35;2339-2205;2457-2150;Aranda y Lozano, 2014
+EB 11;SMC;3;CNA-2412;HH;Cœbito der.;M;21 Ð 40;-17.89;;3120;35;1434-1308;1492-1285;Aranda y Lozano, 2014
+EB 11;SMC;3;CSIC-201A;HH;Hueso hum.;;;;;840;100;-;990-1390 cal AD;Almagro Gorbea, 1973
+EB 11;SMC;3;CSIC-201B;HH;Hueso hum.;;;;;2570;100;826-541;898-412;Almagro Gorbea, 1973
+EB 4;SMC;4;Ua-73783;HH;Parietal;F?;Adulto;-19.6;3.3;3056;29;1384-1269;1407-1225;El presente art’culo
+EB 4;SMC;4;Ua-73784;HH;Parietal;;Adulto;-18.8;3.3;3205;30;1499-1446;1514-1419;El presente art’culo
+EB 4;SMC;4;Ua-73785;HH;Parietal;F?;Adulto;-19.5;3.2;3221;29;1506-1447;1530-1427;El presente art’culo
+EB 4;SMC;4;Ua-73786;HH;Parietal;F?;Adulto;-19.9;3.3;3377;30;1731-1621;1743-1544;El presente art’culo
+EB 4 ;SMC;4;Ua-73782;HH;Frontal;M;Adulto;-19.4;3.4;2884;30;1114-1011;1199-933;El presente art’culo
+EB 5;SMC;3;Ua-73787;HH;Occipital;M?;Adulto;-18.9;3.2;3064;30;1390-1280;1412-1229;El presente art’culo
+EB 5;SMC;3;Ua-73788;HH;Occipital;;Infantil 1;-18.9;3.2;3056;30;1385-1268;1408-1225;El presente art’culo
+EB 5;SMC;3;Ua-73789;HH;Parietal;;Adulto;-19.1;3.3;3393;32;1735-1627;1865-1547;El presente art’culo
+EB 5;SMC;3;Ua-73790;HH;Parietal;;Adulto;-19.4;3.4;3358;31;1729-1548;1737-1538;El presente art’culo
+EB 7;SMC;4;CSIC-81;Carb.;;;;;;4280;130;3092-2670;3339-2505;Almagro Gorbea, 1973
+EB 7;SMC;4;CSIC-82;Carb.;;;;;;4300;130;3263-2677;3341-2581;Almagro Gorbea, 1973
+EB 8;SMC;4;Beta-436480;HH;Mand’bula;M;20 Ð 30;-19.1;3.4;3850;30;2440-2210;2460-2200;Aranda et al., 2018
+EB 8;SMC;4;Beta-436481;HH;Mand’bula;;26 Ð 35;-19.1;3.4;4040;30;2620-2490;2840-2470;Aranda et al., 2018
+EB 8;SMC;4;Beta-440651;HH;FŽmur der.;;19 Ð 20;-19.1;3.3;3140;30;1450-1320;1500-1300;Aranda et al., 2018
+EB 8;SMC;4;Beta-440653;HH;Hœmero izq.;;18 Ð 25;-18.9;3.4;4030;30;2580-2490;2630-2470;Aranda et al., 2018
+EB 8;SMC;4;Beta-440654;HH;FŽmur izq.;;6 Ð 12;-18.7;3.2;3990;30;2570-2470;2580-2460;Aranda et al., 2018
+EB 8;SMC;4;CNA-3230;HH;Mand’bula;M;17 Ð 25;-18.9;3.2;4159;42;2880-2670;2890-2620;Aranda et al., 2018
+EB 8;SMC;4;CNA-3231;HH;Mand’bula;M;26 Ð 40;-19.48;3.2;4190;40;2890-2690;2900-2630;Aranda et al., 2018
+EB 8;SMC;4;CNA-3233;HH;Sacro ;;< 7;-18.89;3.2;3939;36;2490-2340;2570-2300;Aranda et al., 2018
+EB 8;SMC;4;CNA-3234;HH;Mand’bula;M;33 Ð 45;-18.38;3.1;4132;35;2870-2620;2880-2580;Aranda et al., 2018
+EB 8;SMC;4;CNA-3239;HH;Tibia der.;;Adulto;-18.14;3.3;3724;35;2200-2040;2280-2020;Aranda et al., 2018
+EB 8;SMC;4;ETH-66525;HH;Mand’bula;M;33 Ð 55;-21.4;3.4;3888;25;2460-2340;2470-2290;Aranda et al., 2018
+EB 8 ;SMC;4;CNA-3237;HH;Tibia der.;;Adulto;-21.84;3.2;3083;32;1410-1300;1430-1260;Aranda et al., 2018
+EB 9;SMC;4;Beta-436482;HH;Temporal der.;;Adulto;-18.9;3.3;3550;30;1950-1780;2010-1770;Aranda et al., 2018
+EB 9;SMC;4;Beta-436483;HH;Mand’bula ;M;25 Ð 30;-18.5;3.4;4330;30;3010-2890;3020-2890;Aranda et al., 2018
+EB 9;SMC;4;Beta-440648;HH;Pelvis izq.;F;40 Ð 44;-18.8;3.3;3480;30;1880-1750;1890-1690;Aranda et al., 2018
+EB 9;SMC;4;Beta-440649;HH;Pelvis izq.;;< 17;-19.0;3.3;3600;30;2020-1910;2040-1880;Aranda et al., 2018
+EB 9;SMC;4;Beta-440650;HH;Cresta il’aca;;< 17;-20.0;3.4;3720;30;2200-2040;2210-2030;Aranda et al., 2018
+EB 9;SMC;4;Beta-440652;HH;Mand’bula;;Joven ad.;-18.6;3.4;3540;30;1930-1780;1960-1760;Aranda et al., 2018
+EB 9;SMC;4;CNA-3247;HH;Occipital;;5 Ð 7;-17.81;3.3;3426;35;1780-1660;1880-1630;Aranda et al., 2018
+EB 9;SMC;4;CNA-3248;HH;Temporal der.;;Adulto;-18.73;3.2;3335;36;1690-1540;1740-1520;Aranda et al., 2018
+EB 9;SMC;4;CNA-3250;HH;Temporal der.;;Adulto;-17.54;3.2;3768;35;2280-2130;2300-2040;Aranda et al., 2018
+EB 9;SMC;4;CNA-3252;HH;Temporal der.;;Adulto;-20.22;3.1;3670;35;2140-1980;2190-1940;Aranda et al., 2018
+EB 9;SMC;4;CNA-3256;HH;Hœmero izq.;;7 Ð 12;-18.88;2.9;3037;31;1380-1230;1410-1210;Aranda et al., 2018
+EB 9;SMC;4;ETH-66526;HH;Hœmero der.;;Adulto;-18.5;3.3;3606;25;2020-1920;2030-1890;Aranda et al., 2018
+EB 9;SMC;4;ETH-66527;HH;FŽmur der.;;Adulto;-18.7;3.3;3618;25;2030-1940;2040-1890;Aranda et al., 2018
+EB 9;SMC;4;ETH-66528;HH;FŽmur der.;;Adulto;-20.5;3.3;3905;25;2470-2340;2470-2300;Aranda et al., 2018
+EB 9;SMC;4;ETH-66529;HH;Temporal ;;Adulto;-20.5;3.2;3615;25;2030-1940;2040-1890;Aranda et al., 2018
+EB 9;SMC;4;ETH-68006;HH;FŽmur der.;;< 17;-17.8;3.4;3564;22;1940-1885;2010-1780;Aranda et al., 2018
+EC-1;;;Beta-575146;HH;Metatarso 1 pie dere.;M;Adulto;-19,3;3.3;4000;30;2568-2471;2578-2464;El presente art’culo
+EC-2;;;Beta-575150;HH;Metatarso 1 pie dere.;F;Adulto;-19,1;3.3;3880;30;2454-2299;2465-2211;El presente art’culo
+LM 52;SMC;2;CNA4436-1-1;HH;Frontal;F?;Adulto;-21,66;;3880;30;2454-2308;2467-2235;Molina et al., 2020b
+LM 55;SMC;4;CNA4437-1-1;HH;Frontal;F;Adulto;-20,74;;4070;30;2832-2500;2851-2491;Molina et al., 2020b
+LM 56;SMC;2;CNA4439-1-1;HH;Frontal;F?;Adulto;-21,13;;3970;30;2564-2465;2574-2350;Molina et al., 2020b
+LM 57;SMP;4;CNA4440-1-1;HH;Parietal ;F?;Adulto;-19,94;;4240;30;2904-2780;2911-2705;Molina et al., 2020b
+LM 57;SMP;4;CNA4441-1-1;HH;Parietal;F?;Adulto;-21,17;;4070;30;2832-2500;2851-2491;Molina et al., 2020b
+LM 57;SMP;4;CNA4443-1-1;HH;Parietal;M?;Adulto;-22,51;;4100;30;2840-2579;2862-2503;Molina et al., 2020b
+LM 57;SMP;4;CNA4444-1-1;HH;Cr‡neo;F?;Adulto;-21,24;;4150;30;2867-2671;2876-2628;Molina et al., 2020b
+LM 67;SMC;4;CNA4445-1-1;HH;Parietal;;Adulto;-24,23;;3980;30;2564-2469;2577-2457;Molina et al., 2020b
+LM 68;SMC;4;CNA4448-1-1;HH;Hueso largo;F?;Adulto;-20,86;;4050;30;2620-2495;2834-2478;Molina et al., 2020b
+LM 71/XIV;SMC;4;SUERC-80508;HH;Diente 36;;Joven ad.;-19.1;3.2;4106;29;2850-2580;2870-2570;Aranda et al., 2020b
+LM 71/XIV;SMC;4;SUERC-82840;HH;Diente 36;;Joven ad.;-19;3.1;3961;20;2560-2460;2570-2355;Aranda et al., 2020b
+LM 71/XIV;SMC;4;SUERC-86913;HH;Diente 36;;Adulto;-18.7;3.3;3883;34;2460-2310;2470-2210;Aranda et al., 2020b
+LM 71/XIV;SMC;4;SUERC-86917;HH;Diente 37;;Adulto;-18,8;3.4;3938;34;2490-2350;2570-2300;Aranda et al., 2020b
+LM 74;SMP;4;CNA4451-1-1;HH;Frontal;F?;Adulto;-19,28;;4290;30;2913-2890;3009-2877;Molina et al., 2020b
+LM 74;SMP;4;ETH-89499;HH;Mand’bula ;;Adulto;-19.5;3.4;3963;27;2570-2460;2580-2340;Aranda et al., 2020b
+LM 74;SMP;4;GrM-14046;HH;Mand’bula ;;Adulto;-19.9;3.3;4111;16;2885-2615;2860-2580;Aranda et al., 2020b
+LM 74;SMP;4;GrM-14657;HH;Clav’cula;;Juvenil;-18.5;3.3;4198;17;2885-2760;2890-2700;Aranda et al., 2020b
+LM 74;SMP;4;SUERC-80507;HH;Diente 46;;Adulto;-18.2;3.2;4286;33;2920-2880;3020-2870;Aranda et al., 2020b
+LM 74;SMP;4;SUERC-86903;HH;Diente 23;;Adulto;-18.5;3.4;4370;35;3020-2920;3090-2910;Aranda et al., 2020b
+LM 74;SMP;4;SUERC-86907;HH;Diente 23;;Adulto;-19.2;3.5;4466;35;3330-3040;3340-3020;Aranda et al., 2020b
+LM 74;SMP;4;SUERC-86908;HH;Diente 23;;Adulto;-19.3;3.2;4424;32;3260-2940;3320-2320;Aranda et al., 2020b
+LM 74;SMP;4;SUERC-86909;HH;Diente 23;;Adulto;-17.9;3.4;4136;32;2860-2630;2870-2600;Aranda et al., 2020b
+LM 74;SMP;4;SUERC-86910;HH;Diente 23;;Adulto;-19;;4041;34;2620-2490;2830-2470;Aranda et al., 2020b
+LM 74;SMP;4;SUERC-86911;HH;Diente 74;;Infantil ;-18;3.4;4288;35;2920-2880;3010-2870;Aranda et al., 2020b
+LM 74;SMP;4;SUERC-86912;HH;Diente 72;;Infantil;-19;;4569;35;3480-3130;3490-3100;Aranda et al., 2020b
+LM 74;SMP;4;Ua-73797;HH;Metatarso 4¼ Der;;Adulto;-19.6;3.3;4101;32;2843-2577;2864-2499;El presente art’culo
+LM 74;SMP;4;Ua-73798;HH;Di‡fisis F’bula ?;;Infantil 2;-19.5;3.4;3990;33;2566-2468;2618-2359;El presente art’culo
+LM 75;SMC;4;SUERC-80506;HH;Diente 37;;Adulto;-19.3;3.2;3943;30;2550-2340;2570-2330;Aranda et al., 2020b
+LM 75;SMC;4;SUERC-82835;HH;Diente 35;;Adulto;-19.7;3.3;4023;25;2580-2490;2620-2470;Aranda et al., 2020b
+LM 75;SMC;4;SUERC-82839;HH;Diente 34;;Adulto;-18.9;3.3;3917;25;2470-2340;2480-2300;Aranda et al., 2020b
+LM 75;SMC;4;SUERC-86902;HH;Diente 37;;Adulto;-18.9;3.3;3872;32;2450-2290;2470-2210;Aranda et al., 2020b
+LM L;SMC;4;Ua-79260;HH;Di‡fisis Hœmero;;Adulto;-20.1;3.3;3576;32;2007-1885;2026-1778;El presente art’culo
+LM L;SMC;4;Ua-79261;HH;Di‡fisis;;Adulto;-27.9;3.2;3960;31;2566-2409;2570-2345;El presente art’culo
+LM L;SMC;4;Ua-79262;HH;VŽrtebra;;Adulto;-19.6;3.1;3686;38;2135-1986;2196-1953;El presente art’culo
+LM XIX;SMC;4;KN-72;Carb;-;;;;;4380;120;3325-2894;3485-2678;Schwabedissen y Freundlich, 1966
+LM XXVI;SMC;2;CNA4453-1-1;HH;Cœbito;M;Adulto;-19,72;;3920;30;2470-2348;2479-2299;Molina et al., 2020b
+LM XXVI;SMC;2;CNA4457-1-1;HH;FŽmur;F;Juvenil;-26,21;;3540;30;1931-1781;1953-1768;Molina et al., 2020b
+LM XXVII;SMC;4;SUERC-106339;HH;-;-;-;-20;3.2;4022;29;2574-2476;2622-2468;Consejer’a de Cultura J. A.
+LM XXVII;SMC;4;SUERC-106340;HH;-;-;-;-19,9;3.1;4094;29;2842-2576;2860-2498;Consejer’a de Cultura J. A.
+LM XXVII;SMC;4;SUERC-106341;HH;-;-;-;-19.3;3.2;3923;29;2468-2349;2552-2296;Consejer’a de Cultura J. A.
+LM XXVII;SMC;4;SUERC-106342;HH;-;-;-;-19.88;3.2;4168;29;2875-2679;2882-2632;Consejer’a de Cultura J. A.
+LM XXVII;SMC;4;Ua-79263;HH;C—ndilo de fŽmur;F;Joven ad.;-20.0;3.3;4358;40;3010-2913;3091-2896;El presente art’culo
+LM XXVII;SMC;4;Ua-79264;HH;Di‡fisis;;Adulto;-19.4;3.2;3994;34;2567-2469;2620-2410;El presente art’culo
+LM XXVII;SMC;4;Ua-79265;HH;C—ndilo de fŽmur;;Adulto;-19.7;3.5;3823;43;2341-2152;2454-2142;El presente art’culo
+LM XXX ;SMC;4;Ua-79271;HH;Costilla;;;-20.1;3.2;3549;31;1940-1780;2012-1770;El presente art’culo
+LM XXX ;SMC;4;Ua-79272;HH;Ulna izq.;;;-19.4;3.4;3682;34;2134-1984;2193-1956;El presente art’culo
+LM XXXVI;SMP;1;Ua-79273;HH;Temporal izq.;;;-19.4;3.2;4324;31;3007-2894;3014-2889;El presente art’culo
+LM XXXVI;SMP;1;Ua-79274;HH;Temporal der.;;;-19.1;3.2;4137;31;2861-2630;2872-2582;El presente art’culo
+M 8;SMC;4;SUERC-128117;HH;Hœmero der.;-;-;-22.9;;4227;22;2895_2780;2900_2705;Becerra et al., 2025
+M 8;SMC;4;SUERC-128114;HH;Hœmero der.;-;-;-16.9;;4165;22;2875_2695;2880_2635;Becerra et al., 2025
+M 8;SMC;4;SUERC-128116;HH;Hœmero der.;-;-;-19.3;;4162;22;2870_2675;2880_2635;Becerra et al., 2025
+M 8;SMC;4;SUERC-128113;HH;Hœmero der.;-;-;-19.6;;4134;22;2860_2630;2870_2585;Becerra et al., 2025
+M 8;SMC;4;SUERC-128119;HH;FŽmur;-;-;-19.6;;4185;22;2880_2700;2885_2675;Becerra et al., 2025
+M 8;SMC;4;SUERC-128115;HH;Hœmero der.;-;-;-14.4;;4062;22;2625_2500;2840_2490;Becerra et al., 2025
+M 8;SMC;4;SUERC-128118;HH;Hœmero der.;-;-;-14.7;;4104;22;2845_2815;2860_2575;Becerra et al., 2025

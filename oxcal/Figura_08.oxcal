@@ -1,0 +1,31 @@
+Plot()
+ {
+  Sequence()
+  {
+   Boundary("Start SMP");
+   Phase("SMP")
+   {
+    R_Date("SUERC-86912",4569,35);
+    R_Date("SUERC-86907",4466,35);
+    R_Date("SUERC-86908",4424,32);
+    R_Date("SUERC-86903",4370,35);
+    R_Date("Ua-79273",4324,31);
+    R_Date("CNA4451-1-1",4290,30);
+    R_Date("SUERC-86911",4288,35);
+    R_Date("SUERC-80507",4286,33);
+    R_Date("CNA4440-1-1",4240,30);
+    R_Date("GrM-14657",4198,17);
+    R_Date("CNA4444-1-1",4150,30);
+    R_Date("Ua-79274",4137,31);
+    R_Date("SUERC-86909",4136,32);
+    R_Date("GrM-14046",4111,16);
+    R_Date("Ua-73797",4101,32);
+    R_Date("CNA4443-1-1",4100,30);
+    R_Date("CNA4441-1-1",4070,30);
+    R_Date("SUERC-86910",4041,34);
+    R_Date("Ua-73798",3990,33);
+    R_Date("ETH-89499",3963,27);
+   };
+   Boundary("End SMP");
+  };
+ };
